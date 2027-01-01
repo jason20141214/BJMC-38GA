@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://bjmc38ga.jason20141214.workers.dev/$1"
+    }
+  ]
+}
