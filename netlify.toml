@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/*"
+  to = "https://bjmc38ga.jason20141214.workers.dev/:splat"
+  status = 200
+  force = true
